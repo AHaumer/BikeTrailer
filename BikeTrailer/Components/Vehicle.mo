@@ -54,7 +54,8 @@ public
     annotation (Placement(transformation(extent={{-110,-10},{-90,10}})));
   Modelica.Mechanics.Rotational.Components.Inertia inertia(final J=J)
     annotation (Placement(transformation(extent={{-50,80},{-30,100}})));
-  Modelica.Mechanics.Translational.Components.IdealRollingWheel idealRollingWheel(final
+  Modelica.Mechanics.Translational.Components.IdealRollingWheel idealRollingWheel(
+                                                                                  final
       radius=R)
     annotation (Placement(transformation(extent={{-10,80},{10,100}})));
   Modelica.Mechanics.Translational.Components.Mass mass(final m=m)

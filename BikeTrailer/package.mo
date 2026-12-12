@@ -5,7 +5,7 @@ package BikeTrailer "Modeling an electrically driven bike trailer"
   annotation (preferredView="info",
     version="1.3.0",
     versionDate="2025-04-25",
-    uses(Modelica(version="4.0.0")),
+    uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
 <p>
 This is a library dealing with an electrically driven bike trailer.
