@@ -3,7 +3,7 @@ package BikeTrailer "Modeling an electrically driven bike trailer"
   extends Modelica.Icons.Package;
 
   annotation (preferredView="info",
-    version="1.x.x dev",
+    version="1.3.2",
     versionDate="2026-xx-xx",
     uses(Modelica(version="4.1.0")),
     Documentation(info="<html>
